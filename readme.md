@@ -1,14 +1,11 @@
+# Cara membuka file html
+Install extension "Code Runner" pada visual studio code lalu klik kanan pada file html yang dipilih dan klik "Open With Live Server"
+
 # portofolio.html
 Website portfolio pribadi yang menampilkan keterampilan, dan pengalaman.
 
-# portstyle.css
-File css untuk file portofolio.html
-
 # slicing.html
 Website tugas slicing UI/UX dari soal layout Figma
-
-# style.css
-File css untuk file slicing.html
 
 # Fitur
 Download CV: Tombol ini memungkinkan pengunjung untuk mengunduh file PDF CV saya.
